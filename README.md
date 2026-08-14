@@ -1,16 +1,16 @@
-# Hi, I'm Nitya Shrestha 👋
+# Hi, I'm Nitya Shrestha 
 
 I'm a BIT graduate and aspiring software developer interested in full-stack development, AI/ML, and UI/UX design.
 
-## 👩‍💻 About Me
+##  About Me
 
-- 🎓 BIT Graduate
-- 💻 Full-stack web development
-- 🤖 Artificial Intelligence & Machine Learning
-- 🎨 UI/UX design with Figma
-- 🚀 Enjoy building practical projects and learning new technologies
+-  BIT Graduate
+-  Full-stack web development
+-  Artificial Intelligence & Machine Learning
+-  UI/UX design with Figma
+-  Enjoy building practical projects and learning new technologies
 
-## 🛠️ Technologies
+##  Technologies
 
 **Development:** Python, JavaScript, React, Django, Django REST Framework, MySQL
 
@@ -20,7 +20,7 @@ I'm a BIT graduate and aspiring software developer interested in full-stack deve
 
 **Tools:** Git, GitHub, Visual Studio Code, Google Colab, Jupyter Notebook
 
-## 📌 Featured Projects
+##  Featured Projects
 
 ### MindMate
 Full-stack mood tracking and journaling web application developed independently as a Final Year Project.
@@ -32,6 +32,6 @@ Deep learning project comparing a CNN built from scratch with MobileNetV2 transf
 
 **Tech:** Python, TensorFlow, Keras, NumPy, OpenCV, Scikit-learn
 
-## 📫 Connect With Me
+##  Connect With Me
 
 - GitHub: [@nityahh](https://github.com/nityahh)
